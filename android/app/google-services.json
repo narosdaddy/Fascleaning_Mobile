@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912123227896",
+    "project_id": "fastccleaning",
+    "storage_bucket": "fastccleaning.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912123227896:android:b4e9236298b469e13d550d",
+        "android_client_info": {
+          "package_name": "com.example.fastcleaning_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_UB6L3ZHYhVUinO21E-2jP80nqPJ87pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
